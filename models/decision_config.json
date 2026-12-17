@@ -1,0 +1,9 @@
+{
+    "window_minutes": 5,
+    "forecast_horizon_minutes": 30,
+    "failure_horizon_hours": 24,
+    "persistence_windows": 3,
+    "health_indicator_method": "inverse_normalized_anomaly_score",
+    "decision_rule_version": "1.0",
+    "research_prototype": true
+}

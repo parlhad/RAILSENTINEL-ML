@@ -1,0 +1,2 @@
+Model,Precision,Recall,F1,ROC_AUC,Average_Precision,Baseline_AP
+Gaussian Naive Bayes,0.0,0.0,0.0,0.34573584905660376,0.01421025221337698,0.01421025221337698

@@ -1,0 +1,11 @@
+{
+    "timestamp": "2020-06-02 19:55:00",
+    "anomaly_score": 0.999728271418035,
+    "reasons": [
+        "Reservoirs_std_12 is 3.99 standard deviations above its reference mean.",
+        "Oil_temperature shows a deviation from learned multivariate sensor relationships.",
+        "Oil_temperature_std_12 shows a deviation from learned multivariate sensor relationships.",
+        "Motor_current_std_12 is 3.47 standard deviations below its reference mean.",
+        "Oil_level shows a deviation from learned multivariate sensor relationships."
+    ]
+}
